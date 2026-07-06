@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RREF Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <h2>RREF Calculator</h2>
+        
+        <div class="controls">
+            <label>Rows: <input type="number" id="rows" value="3" min="2" max="8"></label>
+            <label>Cols: <input type="number" id="cols" value="4" min="2" max="8"></label>
+            <button onclick="generateGrid()">Set Matrix Size</button>
+        </div>
+
+        <div id="matrix-input" class="matrix-grid"></div>
+        
+        <button id="calculate-btn" onclick="processMatrix()" style="display: none;">Calculate RREF</button>
+        
+        <div id="result-section" style="display: none;">
+            <h3>Reduced Row Echelon Form:</h3>
+            <div id="matrix-result" class="matrix-grid"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
